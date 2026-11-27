@@ -1,6 +1,6 @@
 id = "c3-icons"
 name = "C3 Icons"
-version = "0.4.0"
+version = "0.4.1"
 schema_version = 1
 authors = ["c3ls contributors"]
 description = "C3 file icons; all other file types fall back to Zed's built-in default icon theme."

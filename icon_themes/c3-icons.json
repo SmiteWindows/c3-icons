@@ -41,7 +41,8 @@
         "expanded": "./icons/chevron-down.svg"
       },
       "file_stems": {
-        "project.json": "project"
+        "project.json": "project",
+        "manifest.json": "project"
       },
       "file_suffixes": {
         "c3": "c3",
@@ -98,7 +99,8 @@
         "expanded": "./icons/chevron-down.svg"
       },
       "file_stems": {
-        "project.json": "project"
+        "project.json": "project",
+        "manifest.json": "project"
       },
       "file_suffixes": {
         "c3": "c3",

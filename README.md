@@ -8,7 +8,7 @@ types are left to Zed's built-in default icon theme.
 Files:
 
 - `.c3` and `.c3i` files use the C3 logo icon.
-- `project.json` uses a dedicated project manifest icon.
+- `project.json` and `manifest.json` use a dedicated project manifest icon.
 - `.c3l` library files use a dedicated library package icon.
 
 Directories:
