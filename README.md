@@ -27,6 +27,12 @@ icons/
   chevron-down.svg
 ```
 
+## Icon source
+
+The C3 file icon is adapted from the MIT-licensed official favicon in
+[`c3lang/c3-web`](https://github.com/c3lang/c3-web/blob/main/docs/assets/favicon.svg).
+See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for attribution and license terms.
+
 ## Install as a dev extension
 
 1. In Zed, run `zed: install dev extension`.
