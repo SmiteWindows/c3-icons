@@ -46,9 +46,6 @@
       "file_icons": {
         "c3": {
           "path": "./icons/c3.svg"
-        },
-        "default": {
-          "path": "./icons/file.svg"
         }
       }
     },
@@ -95,9 +92,6 @@
       "file_icons": {
         "c3": {
           "path": "./icons/c3.svg"
-        },
-        "default": {
-          "path": "./icons/file.svg"
         }
       }
     }

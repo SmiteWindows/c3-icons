@@ -1,12 +1,17 @@
 # C3 Icons
 
-A Zed icon theme for C3 projects.
+A Zed icon theme that overrides only C3-related file icons. All other file
+types are left to Zed's built-in default icon theme.
 
-## Icons
+## Included mappings
 
-- `.c3` and `.c3i` files use the C3 mark.
-- `project.json` files in a C3 project reuse the C3 mark.
-- Generic file, folder, open-folder, and chevron icons are included for the focused theme.
+- `.c3` files
+- `.c3i` files
+- C3 `project.json` files
+
+No non-C3 language, media, archive, or configuration file mappings are
+defined here. When the active C3 theme does not recognize a file, Zed falls
+back to its default icon theme for that file.
 
 ## Layout
 
@@ -16,7 +21,6 @@ icon_themes/
   c3-icons.json
 icons/
   c3.svg
-  file.svg
   folder.svg
   folder-open.svg
   chevron-right.svg
@@ -32,5 +36,5 @@ icons/
 ## Notes
 
 - This extension provides icons only; it does not provide a language server or grammar.
-- The bundled SVGs are original simple glyphs inspired by the C3 wordmark.
+- The theme intentionally does not define a `default` file icon, so unmatched files use Zed's default fallback.
 - Before publishing, replace `repository` in `extension.toml` with the real repository URL.
