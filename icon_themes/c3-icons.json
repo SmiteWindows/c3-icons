@@ -1,0 +1,105 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "C3 Icons",
+  "author": "c3ls contributors",
+  "themes": [
+    {
+      "name": "C3 Icons Dark",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/folder.svg",
+        "expanded": "./icons/folder-open.svg"
+      },
+      "named_directory_icons": {
+        "src": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        },
+        "test": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        },
+        "tests": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        },
+        "build": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        },
+        "lib": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        }
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/chevron-right.svg",
+        "expanded": "./icons/chevron-down.svg"
+      },
+      "file_stems": {
+        "project.json": "c3"
+      },
+      "file_suffixes": {
+        "c3": "c3",
+        "c3i": "c3"
+      },
+      "file_icons": {
+        "c3": {
+          "path": "./icons/c3.svg"
+        },
+        "default": {
+          "path": "./icons/file.svg"
+        }
+      }
+    },
+    {
+      "name": "C3 Icons Light",
+      "appearance": "light",
+      "directory_icons": {
+        "collapsed": "./icons/folder.svg",
+        "expanded": "./icons/folder-open.svg"
+      },
+      "named_directory_icons": {
+        "src": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        },
+        "test": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        },
+        "tests": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        },
+        "build": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        },
+        "lib": {
+          "collapsed": "./icons/folder.svg",
+          "expanded": "./icons/folder-open.svg"
+        }
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/chevron-right.svg",
+        "expanded": "./icons/chevron-down.svg"
+      },
+      "file_stems": {
+        "project.json": "c3"
+      },
+      "file_suffixes": {
+        "c3": "c3",
+        "c3i": "c3"
+      },
+      "file_icons": {
+        "c3": {
+          "path": "./icons/c3.svg"
+        },
+        "default": {
+          "path": "./icons/file.svg"
+        }
+      }
+    }
+  ]
+}
