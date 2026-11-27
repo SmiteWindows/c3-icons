@@ -5,9 +5,17 @@ types are left to Zed's built-in default icon theme.
 
 ## Included mappings
 
-- `.c3` files
-- `.c3i` files
-- C3 `project.json` files
+Files:
+
+- `.c3` and `.c3i` files use the C3 logo icon.
+- `project.json` uses a dedicated project manifest icon.
+- `.c3l` library files use a dedicated library package icon.
+
+Directories:
+
+- `src` uses the source folder icon.
+- `lib` and `libs` use the library folder icon.
+- `test`, `tests`, and `build` keep the generic folder icon.
 
 No non-C3 language, media, archive, or configuration file mappings are
 defined here. When the active C3 theme does not recognize a file, Zed falls
@@ -21,8 +29,14 @@ icon_themes/
   c3-icons.json
 icons/
   c3.svg
+  project.svg
+  library.svg
   folder.svg
   folder-open.svg
+  folder-source.svg
+  folder-source-open.svg
+  folder-library.svg
+  folder-library-open.svg
   chevron-right.svg
   chevron-down.svg
 ```

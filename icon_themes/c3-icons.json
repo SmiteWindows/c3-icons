@@ -12,8 +12,8 @@
       },
       "named_directory_icons": {
         "src": {
-          "collapsed": "./icons/folder.svg",
-          "expanded": "./icons/folder-open.svg"
+          "collapsed": "./icons/folder-source.svg",
+          "expanded": "./icons/folder-source-open.svg"
         },
         "test": {
           "collapsed": "./icons/folder.svg",
@@ -28,8 +28,12 @@
           "expanded": "./icons/folder-open.svg"
         },
         "lib": {
-          "collapsed": "./icons/folder.svg",
-          "expanded": "./icons/folder-open.svg"
+          "collapsed": "./icons/folder-library.svg",
+          "expanded": "./icons/folder-library-open.svg"
+        },
+        "libs": {
+          "collapsed": "./icons/folder-library.svg",
+          "expanded": "./icons/folder-library-open.svg"
         }
       },
       "chevron_icons": {
@@ -37,15 +41,22 @@
         "expanded": "./icons/chevron-down.svg"
       },
       "file_stems": {
-        "project.json": "c3"
+        "project.json": "project"
       },
       "file_suffixes": {
         "c3": "c3",
-        "c3i": "c3"
+        "c3i": "c3",
+        "c3l": "library"
       },
       "file_icons": {
         "c3": {
           "path": "./icons/c3.svg"
+        },
+        "project": {
+          "path": "./icons/project.svg"
+        },
+        "library": {
+          "path": "./icons/library.svg"
         }
       }
     },
@@ -58,8 +69,8 @@
       },
       "named_directory_icons": {
         "src": {
-          "collapsed": "./icons/folder.svg",
-          "expanded": "./icons/folder-open.svg"
+          "collapsed": "./icons/folder-source.svg",
+          "expanded": "./icons/folder-source-open.svg"
         },
         "test": {
           "collapsed": "./icons/folder.svg",
@@ -74,8 +85,12 @@
           "expanded": "./icons/folder-open.svg"
         },
         "lib": {
-          "collapsed": "./icons/folder.svg",
-          "expanded": "./icons/folder-open.svg"
+          "collapsed": "./icons/folder-library.svg",
+          "expanded": "./icons/folder-library-open.svg"
+        },
+        "libs": {
+          "collapsed": "./icons/folder-library.svg",
+          "expanded": "./icons/folder-library-open.svg"
         }
       },
       "chevron_icons": {
@@ -83,15 +98,22 @@
         "expanded": "./icons/chevron-down.svg"
       },
       "file_stems": {
-        "project.json": "c3"
+        "project.json": "project"
       },
       "file_suffixes": {
         "c3": "c3",
-        "c3i": "c3"
+        "c3i": "c3",
+        "c3l": "library"
       },
       "file_icons": {
         "c3": {
           "path": "./icons/c3.svg"
+        },
+        "project": {
+          "path": "./icons/project.svg"
+        },
+        "library": {
+          "path": "./icons/library.svg"
         }
       }
     }
