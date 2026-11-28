@@ -57,4 +57,4 @@ See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for attribution and licen
 
 - This extension provides icons only; it does not provide a language server or grammar.
 - The theme intentionally does not define a `default` file icon, so unmatched files use Zed's default fallback.
-- Before publishing, replace `repository` in `extension.toml` with the real repository URL.
+- `repository` in `extension.toml` points to the planned `SmiteWindows/c3-icons` GitHub repository; create that remote before publishing.
